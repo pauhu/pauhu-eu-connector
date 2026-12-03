@@ -1,6 +1,6 @@
-# Pauhu connector entries
+# Pauhu Connector entries
 
-This repository is for anyone who uses the European Language Data Space and wants to read what Pauhu Ltd offers there. It holds the dataset entries and usage policies Pauhu Ltd publishes in its connector. Start with `entries.json`.
+This repository is for anyone who uses the European Language Data Space and wants to read what Pauhu Ltd offers there through our own connector. It holds the dataset entries and usage policies Pauhu Ltd publishes in its connector. Start with `entries.json`.
 
 ## Files
 
