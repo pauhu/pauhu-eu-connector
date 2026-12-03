@@ -461,7 +461,7 @@
         }
       ],
       "dct:description": {
-        "@value": "Fit\nTeams looking for EU-linked research project and publication records.\n\nNot a fit\nComplete Commission project records, reports or deliverables.\n\nSources\nOfficial public European origins; licence shown per source in the catalogue where known.\n\nUnit\nPriced per English source word (GMX-V 2.0 count); delivered as one JSON line per text cell, one variant per language (BCP 47); annual licence, 12 months; price shown when sales open.\n\nAccess\nLive MCP endpoint (https://api.pauhu.eu/mcp) and API. Unlimited API downloads within the licence. The catalogue shows the measured unit count and when it was measured.\n\nSmallest test\nFree-electron laser.\n\nEvidence\nOur update pace for this product: weekly. Sources included: EUR-Lex.",
+        "@value": "Fit\nTeams looking for EU-linked research project and publication records.\n\nNot a fit\nComplete Commission project records, reports or deliverables.\n\nSources\nOfficial public European origins; licence shown per source in the catalogue where known.\n\nUnit\nPriced per English source word (GMX-V 2.0 count); delivered as one JSON line per text cell, one variant per language (BCP 47); annual licence, 12 months; price shown when sales open.\n\nAccess\nLive MCP endpoint (https://api.pauhu.eu/mcp) and API. Unlimited API downloads within the licence. The catalogue shows the measured unit count and when it was measured.\n\nSmallest test\nFree-electron laser.\n\nEvidence\nOur update pace for this product: weekly. Sources included: EUR-Lex. Archived; superseded by Acquis by Pauhu®.",
         "@language": "en"
       },
       "dct:publisher": {
@@ -815,7 +815,7 @@
         }
       ],
       "dct:description": {
-        "@value": "Fit\nMedia regulation, digital services and audiovisual compliance teams.\n\nNot a fit\nWork outside the stated EU media regulation.\n\nSources\nOfficial public European origins; licence shown per source in the catalogue where known.\n\nUnit\nPriced per English source word (GMX-V 2.0 count); delivered as one JSON line per text cell, one variant per language (BCP 47); annual licence, 12 months; price shown when sales open.\n\nAccess\nLive MCP endpoint (https://api.pauhu.eu/mcp) and API. Unlimited API downloads within the licence. The catalogue shows the measured unit count and when it was measured.\n\nSmallest test\nSearch opens when this product launches.\n\nEvidence\nOur update pace for this product: weekly. Sources included: EUR-Lex.",
+        "@value": "Fit\nMedia regulation, digital services and audiovisual compliance teams.\n\nNot a fit\nWork outside the stated EU media regulation.\n\nSources\nOfficial public European origins; licence shown per source in the catalogue where known.\n\nUnit\nPriced per English source word (GMX-V 2.0 count); delivered as one JSON line per text cell, one variant per language (BCP 47); annual licence, 12 months; price shown when sales open.\n\nAccess\nLive MCP endpoint (https://api.pauhu.eu/mcp) and API. Unlimited API downloads within the licence. The catalogue shows the measured unit count and when it was measured.\n\nSmallest test\nSearch opens when this product launches.\n\nEvidence\nOur update pace for this product: weekly. Sources included: EUR-Lex. Archived; superseded by Acquis by Pauhu®.",
         "@language": "en"
       },
       "dct:publisher": {
@@ -1169,7 +1169,7 @@
         }
       ],
       "dct:description": {
-        "@value": "Fit\nElectricity-market, energy compliance and interoperability teams.\n\nNot a fit\nWork outside EU energy regulation.\n\nSources\nOfficial public European origins; licence shown per source in the catalogue where known.\n\nUnit\nPriced per English source word (GMX-V 2.0 count); delivered as one JSON line per text cell, one variant per language (BCP 47); annual licence, 12 months; price shown when sales open.\n\nAccess\nLive MCP endpoint (https://api.pauhu.eu/mcp) and API. Unlimited API downloads within the licence. The catalogue shows the measured unit count and when it was measured.\n\nSmallest test\nDirective (EU) 2018/2001 renewable energy.\n\nEvidence\nOur update pace for this product: weekly. Sources included: EUR-Lex.",
+        "@value": "Fit\nElectricity-market, energy compliance and interoperability teams.\n\nNot a fit\nWork outside EU energy regulation.\n\nSources\nOfficial public European origins; licence shown per source in the catalogue where known.\n\nUnit\nPriced per English source word (GMX-V 2.0 count); delivered as one JSON line per text cell, one variant per language (BCP 47); annual licence, 12 months; price shown when sales open.\n\nAccess\nLive MCP endpoint (https://api.pauhu.eu/mcp) and API. Unlimited API downloads within the licence. The catalogue shows the measured unit count and when it was measured.\n\nSmallest test\nDirective (EU) 2018/2001 renewable energy.\n\nEvidence\nOur update pace for this product: weekly. Sources included: EUR-Lex. Archived; superseded by Acquis by Pauhu®.",
         "@language": "en"
       },
       "dct:publisher": {
@@ -1527,7 +1527,7 @@
         }
       ],
       "dct:description": {
-        "@value": "Fit\nCultural heritage, museum and cultural-goods compliance teams.\n\nNot a fit\nWork outside EU cultural-goods regulation and cross-border cultural metadata.\n\nSources\nOfficial public European origins; licence shown per source in the catalogue where known.\n\nUnit\nPriced per English source word (GMX-V 2.0 count); delivered as one JSON line per text cell, one variant per language (BCP 47); annual licence, 12 months; price shown when sales open.\n\nAccess\nLive MCP endpoint (https://api.pauhu.eu/mcp) and API. Unlimited API downloads within the licence. The catalogue shows the measured unit count and when it was measured.\n\nSmallest test\nMuseum objects.\n\nEvidence\nOur update pace for this product: irregular. Sources included: EUR-Lex, Europeana.",
+        "@value": "Fit\nCultural heritage, museum and cultural-goods compliance teams.\n\nNot a fit\nWork outside EU cultural-goods regulation and cross-border cultural metadata.\n\nSources\nOfficial public European origins; licence shown per source in the catalogue where known.\n\nUnit\nPriced per English source word (GMX-V 2.0 count); delivered as one JSON line per text cell, one variant per language (BCP 47); annual licence, 12 months; price shown when sales open.\n\nAccess\nLive MCP endpoint (https://api.pauhu.eu/mcp) and API. Unlimited API downloads within the licence. The catalogue shows the measured unit count and when it was measured.\n\nSmallest test\nMuseum objects.\n\nEvidence\nOur update pace for this product: irregular. Sources included: EUR-Lex, Europeana. Archived; superseded by Acquis by Pauhu®.",
         "@language": "en"
       },
       "dct:publisher": {
@@ -1885,7 +1885,7 @@
         }
       ],
       "dct:description": {
-        "@value": "Fit\nTransport regulation and cross-border mobility teams.\n\nNot a fit\nWork outside EU transport regulation.\n\nSources\nOfficial public European origins; licence shown per source in the catalogue where known.\n\nUnit\nPriced per English source word (GMX-V 2.0 count); delivered as one JSON line per text cell, one variant per language (BCP 47); annual licence, 12 months; price shown when sales open.\n\nAccess\nLive MCP endpoint (https://api.pauhu.eu/mcp) and API. Unlimited API downloads within the licence. The catalogue shows the measured unit count and when it was measured.\n\nSmallest test\nAir passenger transport.\n\nEvidence\nOur update pace for this product: irregular. Sources included: EUR-Lex, Eurostat.",
+        "@value": "Fit\nTransport regulation and cross-border mobility teams.\n\nNot a fit\nWork outside EU transport regulation.\n\nSources\nOfficial public European origins; licence shown per source in the catalogue where known.\n\nUnit\nPriced per English source word (GMX-V 2.0 count); delivered as one JSON line per text cell, one variant per language (BCP 47); annual licence, 12 months; price shown when sales open.\n\nAccess\nLive MCP endpoint (https://api.pauhu.eu/mcp) and API. Unlimited API downloads within the licence. The catalogue shows the measured unit count and when it was measured.\n\nSmallest test\nAir passenger transport.\n\nEvidence\nOur update pace for this product: irregular. Sources included: EUR-Lex, Eurostat. Archived; superseded by Acquis by Pauhu®.",
         "@language": "en"
       },
       "dct:publisher": {
@@ -2239,7 +2239,7 @@
         }
       ],
       "dct:description": {
-        "@value": "Fit\nIndustrial regulatory and machinery compliance teams.\n\nNot a fit\nWork outside EU industrial regulation.\n\nSources\nOfficial public European origins; licence shown per source in the catalogue where known.\n\nUnit\nPriced per English source word (GMX-V 2.0 count); delivered as one JSON line per text cell, one variant per language (BCP 47); annual licence, 12 months; price shown when sales open.\n\nAccess\nLive MCP endpoint (https://api.pauhu.eu/mcp) and API. Unlimited API downloads within the licence. The catalogue shows the measured unit count and when it was measured.\n\nSmallest test\nSearch opens when this product launches.\n\nEvidence\nOur update pace for this product: weekly. Sources included: EUR-Lex.",
+        "@value": "Fit\nIndustrial regulatory and machinery compliance teams.\n\nNot a fit\nWork outside EU industrial regulation.\n\nSources\nOfficial public European origins; licence shown per source in the catalogue where known.\n\nUnit\nPriced per English source word (GMX-V 2.0 count); delivered as one JSON line per text cell, one variant per language (BCP 47); annual licence, 12 months; price shown when sales open.\n\nAccess\nLive MCP endpoint (https://api.pauhu.eu/mcp) and API. Unlimited API downloads within the licence. The catalogue shows the measured unit count and when it was measured.\n\nSmallest test\nSearch opens when this product launches.\n\nEvidence\nOur update pace for this product: weekly. Sources included: EUR-Lex. Archived; superseded by Acquis by Pauhu®.",
         "@language": "en"
       },
       "dct:publisher": {
@@ -2597,7 +2597,7 @@
         }
       ],
       "dct:description": {
-        "@value": "Fit\nTourism regulation and cross-border tourism statistics teams.\n\nNot a fit\nWork outside EU tourism regulation and its statistics framework.\n\nSources\nOfficial public European origins; licence shown per source in the catalogue where known.\n\nUnit\nPriced per English source word (GMX-V 2.0 count); delivered as one JSON line per text cell, one variant per language (BCP 47); annual licence, 12 months; price shown when sales open.\n\nAccess\nLive MCP endpoint (https://api.pauhu.eu/mcp) and API. Unlimited API downloads within the licence. The catalogue shows the measured unit count and when it was measured.\n\nSmallest test\nSearch opens when this product launches.\n\nEvidence\nOur update pace for this product: irregular. Sources included: EUR-Lex, Eurostat.",
+        "@value": "Fit\nTourism regulation and cross-border tourism statistics teams.\n\nNot a fit\nWork outside EU tourism regulation and its statistics framework.\n\nSources\nOfficial public European origins; licence shown per source in the catalogue where known.\n\nUnit\nPriced per English source word (GMX-V 2.0 count); delivered as one JSON line per text cell, one variant per language (BCP 47); annual licence, 12 months; price shown when sales open.\n\nAccess\nLive MCP endpoint (https://api.pauhu.eu/mcp) and API. Unlimited API downloads within the licence. The catalogue shows the measured unit count and when it was measured.\n\nSmallest test\nSearch opens when this product launches.\n\nEvidence\nOur update pace for this product: irregular. Sources included: EUR-Lex, Eurostat. Archived; superseded by Acquis by Pauhu®.",
         "@language": "en"
       },
       "dct:publisher": {
@@ -2955,7 +2955,7 @@
         }
       ],
       "dct:description": {
-        "@value": "Fit\nClimate, environmental compliance and sustainability teams.\n\nNot a fit\nWork outside EU climate and environmental regulation.\n\nSources\nOfficial public European origins; licence shown per source in the catalogue where known.\n\nUnit\nPriced per English source word (GMX-V 2.0 count); delivered as one JSON line per text cell, one variant per language (BCP 47); annual licence, 12 months; price shown when sales open.\n\nAccess\nLive MCP endpoint (https://api.pauhu.eu/mcp) and API. Unlimited API downloads within the licence. The catalogue shows the measured unit count and when it was measured.\n\nSmallest test\nRegulation (EU) 2021/1119 climate law.\n\nEvidence\nOur update pace for this product: weekly. Sources included: EUR-Lex, Copernicus.",
+        "@value": "Fit\nClimate, environmental compliance and sustainability teams.\n\nNot a fit\nWork outside EU climate and environmental regulation.\n\nSources\nOfficial public European origins; licence shown per source in the catalogue where known.\n\nUnit\nPriced per English source word (GMX-V 2.0 count); delivered as one JSON line per text cell, one variant per language (BCP 47); annual licence, 12 months; price shown when sales open.\n\nAccess\nLive MCP endpoint (https://api.pauhu.eu/mcp) and API. Unlimited API downloads within the licence. The catalogue shows the measured unit count and when it was measured.\n\nSmallest test\nRegulation (EU) 2021/1119 climate law.\n\nEvidence\nOur update pace for this product: weekly. Sources included: EUR-Lex, Copernicus. Archived; superseded by Acquis by Pauhu®.",
         "@language": "en"
       },
       "dct:publisher": {
@@ -3313,7 +3313,7 @@
         }
       ],
       "dct:description": {
-        "@value": "Fit\nPublic administration, procurement and regulatory compliance teams.\n\nNot a fit\nWork outside the stated European institutional and member-state administrative regulation.\n\nSources\nOfficial public European origins; licence shown per source in the catalogue where known.\n\nUnit\nPriced per English source word (GMX-V 2.0 count); delivered as one JSON line per text cell, one variant per language (BCP 47); annual licence, 12 months; price shown when sales open.\n\nAccess\nLive MCP endpoint (https://api.pauhu.eu/mcp) and API. Unlimited API downloads within the licence. The catalogue shows the measured unit count and when it was measured.\n\nSmallest test\nWhat GDPR obligations apply to public authorities?\n\nEvidence\nOur update pace for this product: irregular. Sources included: EUR-Lex, Eurostat.",
+        "@value": "Fit\nPublic administration, procurement and regulatory compliance teams.\n\nNot a fit\nWork outside the stated European institutional and member-state administrative regulation.\n\nSources\nOfficial public European origins; licence shown per source in the catalogue where known.\n\nUnit\nPriced per English source word (GMX-V 2.0 count); delivered as one JSON line per text cell, one variant per language (BCP 47); annual licence, 12 months; price shown when sales open.\n\nAccess\nLive MCP endpoint (https://api.pauhu.eu/mcp) and API. Unlimited API downloads within the licence. The catalogue shows the measured unit count and when it was measured.\n\nSmallest test\nWhat GDPR obligations apply to public authorities?\n\nEvidence\nOur update pace for this product: irregular. Sources included: EUR-Lex, Eurostat. Archived; superseded by Acquis by Pauhu®.",
         "@language": "en"
       },
       "dct:publisher": {
@@ -3667,7 +3667,7 @@
         }
       ],
       "dct:description": {
-        "@value": "Fit\nBanking, securities, payments and financial compliance teams.\n\nNot a fit\nWork outside EU financial regulation.\n\nSources\nOfficial public European origins; licence shown per source in the catalogue where known.\n\nUnit\nPriced per English source word (GMX-V 2.0 count); delivered as one JSON line per text cell, one variant per language (BCP 47); annual licence, 12 months; price shown when sales open.\n\nAccess\nLive MCP endpoint (https://api.pauhu.eu/mcp) and API. Unlimited API downloads within the licence. The catalogue shows the measured unit count and when it was measured.\n\nSmallest test\nWhat does DORA require of financial entities?\n\nEvidence\nOur update pace for this product: weekly. Sources included: EUR-Lex.",
+        "@value": "Fit\nBanking, securities, payments and financial compliance teams.\n\nNot a fit\nWork outside EU financial regulation.\n\nSources\nOfficial public European origins; licence shown per source in the catalogue where known.\n\nUnit\nPriced per English source word (GMX-V 2.0 count); delivered as one JSON line per text cell, one variant per language (BCP 47); annual licence, 12 months; price shown when sales open.\n\nAccess\nLive MCP endpoint (https://api.pauhu.eu/mcp) and API. Unlimited API downloads within the licence. The catalogue shows the measured unit count and when it was measured.\n\nSmallest test\nWhat does DORA require of financial entities?\n\nEvidence\nOur update pace for this product: weekly. Sources included: EUR-Lex. Archived; superseded by Acquis by Pauhu®.",
         "@language": "en"
       },
       "dct:publisher": {
@@ -4029,7 +4029,7 @@
         }
       ],
       "dct:description": {
-        "@value": "Fit\nAgricultural policy, compliance and agri-food trade teams.\n\nNot a fit\nWork outside EU agricultural regulation.\n\nSources\nOfficial public European origins; licence shown per source in the catalogue where known.\n\nUnit\nPriced per English source word (GMX-V 2.0 count); delivered as one JSON line per text cell, one variant per language (BCP 47); annual licence, 12 months; price shown when sales open.\n\nAccess\nLive MCP endpoint (https://api.pauhu.eu/mcp) and API. Unlimited API downloads within the licence. The catalogue shows the measured unit count and when it was measured.\n\nSmallest test\nSearch opens when this product launches.\n\nEvidence\nOur update pace for this product: not measured. Sources included: EUR-Lex, Eurostat, EFSA.",
+        "@value": "Fit\nAgricultural policy, compliance and agri-food trade teams.\n\nNot a fit\nWork outside EU agricultural regulation.\n\nSources\nOfficial public European origins; licence shown per source in the catalogue where known.\n\nUnit\nPriced per English source word (GMX-V 2.0 count); delivered as one JSON line per text cell, one variant per language (BCP 47); annual licence, 12 months; price shown when sales open.\n\nAccess\nLive MCP endpoint (https://api.pauhu.eu/mcp) and API. Unlimited API downloads within the licence. The catalogue shows the measured unit count and when it was measured.\n\nSmallest test\nSearch opens when this product launches.\n\nEvidence\nOur update pace for this product: not measured. Sources included: EUR-Lex, Eurostat, EFSA. Archived; superseded by Acquis by Pauhu®.",
         "@language": "en"
       },
       "dct:publisher": {
@@ -4587,7 +4587,7 @@
         }
       ],
       "dct:description": {
-        "@value": "Fit\nEU public health law and disease surveillance teams.\n\nNot a fit\nMedicine approvals, safety decisions, shortages or trial registries.\n\nSources\nOfficial public European origins; licence shown per source in the catalogue where known.\n\nUnit\nPriced per English source word (GMX-V 2.0 count); delivered as one JSON line per text cell, one variant per language (BCP 47); annual licence, 12 months; price shown when sales open.\n\nAccess\nLive MCP endpoint (https://api.pauhu.eu/mcp) and API. Unlimited API downloads within the licence. The catalogue shows the measured unit count and when it was measured.\n\nSmallest test\nSearch opens when this product launches.\n\nEvidence\nOur update pace for this product: not measured. Sources included: EUR-Lex, ECDC.",
+        "@value": "Fit\nEU public health law and disease surveillance teams.\n\nNot a fit\nMedicine approvals, safety decisions, shortages or trial registries.\n\nSources\nOfficial public European origins; licence shown per source in the catalogue where known.\n\nUnit\nPriced per English source word (GMX-V 2.0 count); delivered as one JSON line per text cell, one variant per language (BCP 47); annual licence, 12 months; price shown when sales open.\n\nAccess\nLive MCP endpoint (https://api.pauhu.eu/mcp) and API. Unlimited API downloads within the licence. The catalogue shows the measured unit count and when it was measured.\n\nSmallest test\nSearch opens when this product launches.\n\nEvidence\nOur update pace for this product: not measured. Sources included: EUR-Lex, ECDC. Archived; superseded by Acquis by Pauhu®.",
         "@language": "en"
       },
       "dct:publisher": {
@@ -4949,7 +4949,7 @@
         }
       ],
       "dct:description": {
-        "@value": "Fit\nEU legal translation, terminology and multilingual research teams.\n\nNot a fit\nLanguage work outside the stated EU collection.\n\nSources\nOfficial public European origins; licence shown per source in the catalogue where known.\n\nUnit\nPriced per English source word (GMX-V 2.0 count); delivered as one JSON line per text cell, one variant per language (BCP 47); annual licence, 12 months; price shown when sales open.\n\nAccess\nLive MCP endpoint (https://api.pauhu.eu/mcp) and API. Unlimited API downloads within the licence. The catalogue shows the measured unit count and when it was measured.\n\nSmallest test\nTerminology standards.\n\nEvidence\nOur update pace for this product: irregular. Sources included: EUR-Lex, IATE, EUR-Lex language versions.",
+        "@value": "Fit\nEU legal translation, terminology and multilingual research teams.\n\nNot a fit\nLanguage work outside the stated EU collection.\n\nSources\nOfficial public European origins; licence shown per source in the catalogue where known.\n\nUnit\nPriced per English source word (GMX-V 2.0 count); delivered as one JSON line per text cell, one variant per language (BCP 47); annual licence, 12 months; price shown when sales open.\n\nAccess\nLive MCP endpoint (https://api.pauhu.eu/mcp) and API. Unlimited API downloads within the licence. The catalogue shows the measured unit count and when it was measured.\n\nSmallest test\nTerminology standards.\n\nEvidence\nOur update pace for this product: irregular. Sources included: EUR-Lex, IATE, EUR-Lex language versions. Archived; superseded by Acquis by Pauhu®.",
         "@language": "en"
       },
       "dct:publisher": {
@@ -7081,7 +7081,7 @@
         }
       ],
       "dct:description": {
-        "@value": "Fit\nEmployment regulation and occupational skills teams.\n\nNot a fit\nWork outside EU employment regulation.\n\nSources\nOfficial public European origins; licence shown per source in the catalogue where known.\n\nUnit\nPriced per English source word (GMX-V 2.0 count); delivered as one JSON line per text cell, one variant per language (BCP 47); annual licence, 12 months; price shown when sales open.\n\nAccess\nLive MCP endpoint (https://api.pauhu.eu/mcp) and API. Unlimited API downloads within the licence. The catalogue shows the measured unit count and when it was measured.\n\nSmallest test\nSearch opens when this product launches.\n\nEvidence\nOur update pace for this product: irregular. Sources included: EUR-Lex, ESCO.",
+        "@value": "Fit\nEmployment regulation and occupational skills teams.\n\nNot a fit\nWork outside EU employment regulation.\n\nSources\nOfficial public European origins; licence shown per source in the catalogue where known.\n\nUnit\nPriced per English source word (GMX-V 2.0 count); delivered as one JSON line per text cell, one variant per language (BCP 47); annual licence, 12 months; price shown when sales open.\n\nAccess\nLive MCP endpoint (https://api.pauhu.eu/mcp) and API. Unlimited API downloads within the licence. The catalogue shows the measured unit count and when it was measured.\n\nSmallest test\nSearch opens when this product launches.\n\nEvidence\nOur update pace for this product: irregular. Sources included: EUR-Lex, ESCO. Archived; superseded by Acquis by Pauhu®.",
         "@language": "en"
       },
       "dct:publisher": {
